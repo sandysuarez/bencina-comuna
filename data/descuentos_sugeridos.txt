@@ -1,7 +1,13 @@
-Fuente: https://chocale.cl/2026/11/black-friday-en-autos-marcas-lanzan-descuentos-en-vehiculos/
-Extraído: 29-11-2026
+Fuente: https://chocale.cl/2026/11/descuentos-en-bencinas-combustibles-noviembre-copec-arambo-shell-2026/
+Extraído: 30-11-2026
 ------------------------------------------------------------
-No se pudieron extraer líneas automáticamente; abre la fuente y copia a mano.
+Lunes: En la App Copec existen promociones de $100 de descuento por litro para clientes Cencosud Scotiabank y Jumbo Prime. Por su parte, Aramco ofrece una devolución de $150 por litro al pagar con la tarjeta de crédito Banco Consorcio.
+Martes: Los clientes que utilicen tarjetas de crédito del Banco Internacional pueden obtener $100 de descuento por litro de combustible al pagar a través de la App Copec.
+Miércoles: Durante esta jornada es posible obtener hasta $150 de cashback por litro de combustible al pagar con tarjetas de crédito o débito Ripley en estaciones Aramco.
+Jueves: Los clientes Scotiabank podrán recibir hasta $200 de rebaja por litro al pagar con la App Shell. El monto del beneficio dependerá de la tarjeta de crédito utilizada.
+Viernes: Copec, Shell y Aramco ofrecen un cashback desde $50 por litro al pagar con la tarjeta de crédito o prepago Tenpo mediante las billeteras digitales de cada compañía.
+Sábado: Al pagar con la tarjeta de crédito MACHBANK, es posible obtener $100 de descuento por litro a través de la app Copec.
+Domingo: Shell entrega $100 de descuento por litro de bencina a los clientes que paguen su carga con la tarjeta de crédito de Banco BICE.
 ------------------------------------------------------------
 Revisa esto y actualiza data/descuentos.json a mano.
 Recuerda citar la fuente y verificar condiciones con cada banco/distribuidora.
